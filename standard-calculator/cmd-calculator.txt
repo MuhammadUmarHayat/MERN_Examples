@@ -1,0 +1,10 @@
+
+https://chatgpt.com/c/6b2e4e08-0498-83ee-ac45-b8ae1cf663c6
+node -v
+npm -v
+cd C:\xampp\htdocs
+npm create vite@latest standard-calculator -- --template react
+cd standard-calculator
+npm install
+code .
+npm run dev

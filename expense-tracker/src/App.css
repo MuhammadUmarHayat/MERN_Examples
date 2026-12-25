@@ -1,0 +1,66 @@
+* { box-sizing: border-box; font-family: system-ui, sans-serif; }
+body { background: #f4f6f9; margin: 0; padding: 20px; color: #333; }
+.container { max-width: 960px; margin: auto; }
+
+.app-header {
+  display: flex; justify-content: space-between; align-items: center;
+  background: #fff; padding: 15px 25px; border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06); margin-bottom: 20px; flex-wrap: wrap; gap: 10px;
+}
+.controls { display: flex; align-items: center; gap: 10px; }
+.controls select, .controls button { padding: 8px 12px; border-radius: 6px; border: 1px solid #ccc; }
+.btn-export { background: #2563eb; color: #fff; border: none !important; cursor: pointer; }
+
+.dashboard-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 15px; margin-bottom: 20px;
+}
+.card {
+  background: #fff; padding: 20px; border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06); border-left: 5px solid #ccc;
+}
+.card.balance { border-left-color: #2563eb; }
+.card.income { border-left-color: #16a34a; }
+.card.expense { border-left-color: #dc2626; }
+.card h3 { margin: 0 0 8px; font-size: 0.95rem; color: #666; }
+.card .amount { margin: 0; font-size: 1.6rem; font-weight: bold; }
+
+.transaction-form, .transaction-list {
+  background: #fff; padding: 20px; border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06); margin-bottom: 20px;
+}
+.form-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.form-row input, .form-row select {
+  flex: 1; min-width: 130px; padding: 10px; border: 1px solid #ddd; border-radius: 6px;
+}
+.form-row button {
+  padding: 10px 20px; background: #16a34a; color: #fff; border: none; border-radius: 6px; cursor: pointer;
+}
+
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th, td { text-align: left; padding: 12px; border-bottom: 1px solid #eee; }
+.badge { background: #e2e8f0; padding: 4px 8px; border-radius: 4px; font-size: 0.85rem; }
+.text-green { color: #16a34a; font-weight: 600; }
+.text-red { color: #dc2626; font-weight: 600; }
+.btn-delete {
+  background: #fee2e2; color: #dc2626; border: none; padding: 5px 10px; border-radius: 4px; cursor: pointer;
+}
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.chart-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.chart-card h3 {
+  margin: 0 0 15px;
+  font-size: 1rem;
+  color: #333;
+}

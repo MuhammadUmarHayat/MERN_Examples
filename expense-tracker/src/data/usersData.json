@@ -1,0 +1,19 @@
+[
+  {
+    "id": "user_1",
+    "name": "Ali Khan",
+    "transactions": [
+      { "id": 1, "title": "Monthly Salary", "amount": 120000, "type": "income", "category": "Salary", "date": "2026-12-01" },
+      { "id": 2, "title": "House Rent", "amount": 35000, "type": "expense", "category": "Housing", "date": "2026-12-03" },
+      { "id": 3, "title": "Groceries", "amount": 12500, "type": "expense", "category": "Food", "date": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "user_2",
+    "name": "Sara Ahmed",
+    "transactions": [
+      { "id": 1, "title": "Freelance Web Project", "amount": 85000, "type": "income", "category": "Freelance", "date": "2026-12-02" },
+      { "id": 2, "title": "Internet & Utilities", "amount": 8000, "type": "expense", "category": "Bills", "date": "2026-12-04" }
+    ]
+  }
+]

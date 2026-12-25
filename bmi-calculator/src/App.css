@@ -1,0 +1,161 @@
+.app-container {
+    min-height: 100vh;
+    background: #f1f5f9;
+}
+
+.header {
+    background: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.header p {
+    margin-bottom: 0;
+}
+
+.main-content {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+.calculator,
+.result,
+.bmi-info {
+    background: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #1e293b;
+    margin-top: 0;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.calculate-btn {
+    background: #2563eb;
+    color: white;
+    flex: 1;
+}
+
+.reset-btn {
+    background: #64748b;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.result {
+    text-align: center;
+}
+
+.result h1 {
+    font-size: 45px;
+    margin: 15px 0;
+}
+
+.blue {
+    color: #2563eb;
+}
+
+.green {
+    color: #16a34a;
+}
+
+.orange {
+    color: #ea580c;
+}
+
+.red {
+    color: #dc2626;
+}
+
+.bmi-info table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.bmi-info th,
+.bmi-info td {
+    border: 1px solid #e2e8f0;
+    padding: 12px;
+    text-align: left;
+}
+
+.bmi-info th {
+    background: #eff6ff;
+}
+
+.note {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 18px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #64748b;
+}
+
+@media (max-width: 600px) {
+    .main-content {
+        margin: 15px auto;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    .header h1 {
+        font-size: 26px;
+    }
+}

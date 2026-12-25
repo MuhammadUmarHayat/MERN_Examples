@@ -1,0 +1,4 @@
+npm create vite@latest bmi-calculator
+cd bmi-calculator
+npm install
+npm run dev
